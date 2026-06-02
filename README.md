@@ -45,13 +45,3 @@ IdeaVault/
 ├── app.js       # Vanilla ES6 Nervous System (comment-free, localStorage & event logic)
 └── README.md    # Project overview and specifications
 ```
-
----
-
-## 🚀 Running the Project
-
-Since the project is engineered using **Vanilla Web Technologies** (pure HTML, CSS, and Vanilla JavaScript), there are no complex build systems, bundle installers, or setup configurations required.
-
-To run the application:
-1. Clone or open the workspace folder.
-2. Double-click or open **`index.html`** in any modern web browser (Safari, Chrome, Firefox, Edge).
